@@ -10,4 +10,5 @@
     <string name="initializing_model">Initializing model, please wait...</string>
     <string name="navigation_drawer_open">Open navigation drawer</string>
     <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="change_model">Change Model</string>
 </resources>
